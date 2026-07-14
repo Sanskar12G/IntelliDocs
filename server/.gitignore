@@ -1,0 +1,6 @@
+.env
+uploads/
+local_cache/
+node_modules
+dist
+build
